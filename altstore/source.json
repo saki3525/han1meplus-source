@@ -29,6 +29,16 @@
       "minOSVersion": "15.0",
       "versions": [
         {
+          "version": "1.2.7",
+          "buildVersion": "28",
+          "date": "2026-12-06T04:12:36Z",
+          "localizedDescription": "### 更新内容\n- 修复安卓播放视频时会自动息屏锁屏 #128\n- 修复动漫里的简体字幕选择问题 #129\n- 支持影片版本选择。",
+          "downloadURL": "https://github.com/1wc10086/Han1mePlus/releases/download/v1.2.7/iphone.arm64.ipa",
+          "size": 20011677,
+          "minOSVersion": "15.0",
+          "sha256": "f6c2684b152708e2f454a1a5fde4d8279b9aedc9b6f7fec59aacb577e6d5e0df"
+        },
+        {
           "version": "1.2.6",
           "buildVersion": "27",
           "date": "2026-11-25T05:12:54Z",
